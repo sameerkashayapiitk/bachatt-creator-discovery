@@ -1,0 +1,594 @@
+{
+ "generated_at": "2026-06-26",
+ "source": "GET /{ig-user-id}/creator_marketplace_creators",
+ "note": "Standard Access returns Meta mock creators; real usernames, follower counts and insights unlock with Advanced Access (App Review).",
+ "brands": [
+  {
+   "brand": "buchatt_golbal",
+   "ig_id": "17841430430537801",
+   "language": "Hindi",
+   "brand_followers": 578,
+   "onboarded": false,
+   "mock": false,
+   "creator_count": 0,
+   "creators": []
+  },
+  {
+   "brand": "wealthy_bano12",
+   "ig_id": "17841439862548669",
+   "language": "Hindi",
+   "brand_followers": 609,
+   "onboarded": false,
+   "mock": false,
+   "creator_count": 0,
+   "creators": []
+  },
+  {
+   "brand": "bachattapp_telugu",
+   "ig_id": "17841478912798758",
+   "language": "Telugu",
+   "brand_followers": 801,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "400443533935242",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "204041321592970",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "578533626596528",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "633840117315716",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "472450127154117",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "500929650317720",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "962154013035067",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "641236714686189",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "182944405343216",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "901048308297110",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  },
+  {
+   "brand": "bachattapp_marathii",
+   "ig_id": "17841479213235719",
+   "language": "Marathi",
+   "brand_followers": 1745,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "152598630493173",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "995564103520203",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "212826839328754",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "566846518415310",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "145430137311439",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "324317859410842",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "536063229621293",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "920613474049260",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "714522771145049",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "863463943938405",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  },
+  {
+   "brand": "bachattapp_tamil",
+   "ig_id": "17841478721285068",
+   "language": "Tamil",
+   "brand_followers": 1447,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "751897129415914",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "506430211773555",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "516818520184553",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "880994707229607",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "594669073653004",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "942012169782548",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "727760298082935",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "503165862306394",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "521361668221636",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "854545746366934",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  },
+  {
+   "brand": "bachattapp_kannada",
+   "ig_id": "17841479192656686",
+   "language": "Kannada",
+   "brand_followers": 966,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "215976136351266",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "265101830067735",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "569088917457495",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "573003215086587",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "867085160710272",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "207823832084568",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "410657324726660",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "550699620702529",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "906021795332602",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "188454010744813",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  },
+  {
+   "brand": "buchutt_global",
+   "ig_id": "17841478684356296",
+   "language": "Hindi / Global",
+   "brand_followers": 6606,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "611686849021792",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "793008952308733",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "584771130749019",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "589554672804382",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "635927021162463",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "872305528342230",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "766915911365770",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "234290620577698",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "260226064161811",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "793567661815163",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  },
+  {
+   "brand": "bachattapp_bengali",
+   "ig_id": "17841478972226428",
+   "language": "Bengali",
+   "brand_followers": 1795,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "765059248821777",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "864221633193950",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "383862125851260",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "911400147010635",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "448265140744131",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "272343253814944",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "362166003608988",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "941956850761082",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "892217757694789",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "212444059334094",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  },
+  {
+   "brand": "bachattapp",
+   "ig_id": "17841472637211198",
+   "language": "English / Hindi",
+   "brand_followers": 51258,
+   "onboarded": true,
+   "mock": true,
+   "creator_count": 10,
+   "creators": [
+    {
+     "id": "378732860338666",
+     "username": "mocked_username_1",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "680403500942537",
+     "username": "mocked_username_2",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "129204665317324",
+     "username": "mocked_username_3",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "804715377537458",
+     "username": "mocked_username_4",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "252647339023169",
+     "username": "mocked_username_5",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "497794446104334",
+     "username": "mocked_username_6",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "137259876991510",
+     "username": "mocked_username_7",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "303767544534944",
+     "username": "mocked_username_8",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "411401364040609",
+     "username": "mocked_username_9",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    },
+    {
+     "id": "571597723948936",
+     "username": "mocked_username_10",
+     "name": null,
+     "follower_count": null,
+     "is_verified": null
+    }
+   ]
+  }
+ ]
+}
