@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bachatt Creator Discovery</title>
+<style>
+  :root{--ink:#0f1115;--muted:#6b7280;--line:#e7e9ee;--accent:#1f6feb;--accent2:#16a34a;--bg:#f6f8fb}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:980px;margin:0 auto;padding:40px 24px 90px}
+  .top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+  .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+  .hero{padding:54px 0 28px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-size:40px;line-height:1.1;margin:10px 0 14px;max-width:18ch}
+  .sub{color:var(--muted);font-size:18px;max-width:60ch}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .flow{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:28px}
+  .flow ol{margin:0;padding-left:20px}
+  .flow li{margin:8px 0;color:#2a2f37}
+  code{background:#eef1f6;padding:2px 6px;border-radius:5px;font-size:13px}
+  .pill{display:inline-block;background:#eaf1ff;color:var(--accent);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin-right:6px}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px;display:flex;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--muted)}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="dot"></span> Bachatt Creator Discovery</div>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="data-deletion.html">Data Deletion</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+
+  <section class="hero">
+    <span class="tag">Internal marketing tool</span>
+    <h1>Find the right creators for Partnership Ads, faster.</h1>
+    <p class="sub">Bachatt Creator Discovery uses Meta's Instagram &amp; Facebook Creator Marketplace API to
+    surface creators matched to our brand accounts, then ranks them by language and audience so our media buyers
+    can shortlist for paid Partnership Ads across seven Indian-language markets.</p>
+    <div style="margin-top:18px">
+      <span class="pill">Hindi</span><span class="pill">Telugu</span><span class="pill">Tamil</span>
+      <span class="pill">Kannada</span><span class="pill">Marathi</span><span class="pill">Bengali</span><span class="pill">English</span>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div class="card"><h3>Discover</h3><p>Pull marketplace-matched creators for each onboarded Bachatt brand account via <code>creator_marketplace_creators</code>.</p></div>
+    <div class="card"><h3>Rank</h3><p>Sort creators by language market, follower band, and relevance to savings &amp; finance content.</p></div>
+    <div class="card"><h3>Activate</h3><p>Shortlist is briefed to media buyers, who launch Partnership Ads through Meta's own tools.</p></div>
+  </div>
+
+  <div class="flow">
+    <h3 style="margin-top:0">How it works</h3>
+    <ol>
+      <li>A server-side job authenticates with a Page access token owned by the <strong>Bachatt</strong> business.</li>
+      <li>It calls <code>GET /{ig-user-id}/creator_marketplace_creators</code> for each onboarded brand account.</li>
+      <li>Results are ranked and written to an internal shortlist used only by Bachatt's growth team.</li>
+      <li>No creator data is shown publicly, sold, or used outside Partnership Ads. Creators can request deletion anytime.</li>
+    </ol>
+  </div>
+
+  <footer>
+    <span>© 2026 Bachatt — internal use only</span>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="data-deletion.html">Data Deletion</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:frame.video@bachatt.app">frame.video@bachatt.app</a>
+  </footer>
+</div>
+</body>
+</html>
