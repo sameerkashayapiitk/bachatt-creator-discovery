@@ -30,6 +30,10 @@ def g(path, params=None, token=None):
         return {"_err": e.code, "body": json.loads(e.read().decode())}
 
 acc = g("me/accounts", {"fields": "id,name,access_token,instagram_business_account{id,username,followers_count}", "limit": 100})
+if "_err" in acc or not acc.get("data"):
+    msg = acc.get("body", {}).get("error", {}).get("message", "no pages returned")
+    sys.exit(f"ABORT: token invalid/expired or no pages ({msg}). creators.json left unchanged. "
+             f"Generate a fresh Page token into ../.env and retry.")
 brands = []
 for p in acc.get("data", []):
     iba = p.get("instagram_business_account") or {}
@@ -49,6 +53,9 @@ for p in acc.get("data", []):
     brands.append({"brand": iba.get("username"), "ig_id": ig, "language": LANG.get(iba.get("username"), "—"),
                    "brand_followers": iba.get("followers_count"), "onboarded": onboarded,
                    "mock": mock, "creator_count": len(creators), "creators": creators})
+
+if sum(b["onboarded"] for b in brands) == 0:
+    sys.exit("ABORT: 0 onboarded brands returned — refusing to overwrite creators.json with empty data.")
 
 any_mock = any(b["mock"] for b in brands)
 note = ("Standard Access returns Meta mock creators; real usernames, follower counts and insights "
