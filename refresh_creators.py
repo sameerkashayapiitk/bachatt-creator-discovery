@@ -73,4 +73,9 @@ if "--push" in sys.argv:
     subprocess.run(["git", "-C", HERE, "-c", "user.email=frame.video@bachatt.app", "-c", "user.name=Sameer",
                     "commit", "-m", "refresh creators.json"], check=True)
     subprocess.run(["git", "-C", HERE, "push", "origin", "main"], check=True)
-    print("pushed — GitHub Pages updates in ~1 min")
+    print("git pushed (GitHub Pages backup updates in ~1 min)")
+
+if "--push" in sys.argv or "--deploy" in sys.argv:
+    # Deploy to Netlify (folder is linked via .netlify/state.json)
+    subprocess.run(["netlify", "deploy", "--prod", "--dir", HERE], cwd=HERE, shell=True)
+    print("netlify deployed — https://bachatt-creator-discovery.netlify.app")
